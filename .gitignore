@@ -1,0 +1,35 @@
+# VS Code
+.vscode/
+
+# Compiled files
+bin/
+obj/
+*.o
+*.exe
+*.out
+
+# Build directories
+build/
+cmake-build-*/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ImGui backup files
+imgui.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Backup files
+*.bak
+*.swp
+*~
